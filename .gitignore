@@ -1,0 +1,39 @@
+# Кэш и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+.env/
+
+# Переменные окружения и секреты (API-ключи, пароли)
+.env
+.env.local
+
+# Настройки IDE и редакторов кода
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Тестирование и покрытие кода
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Сборка пакетов и дистрибутивы
+build/
+dist/
+*.egg-info/
+
+# Логи и локальные базы данных
+*.log
+*.sqlite3
+*.db
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
